@@ -1,5 +1,5 @@
-name = input("enter employee name:")
-wages = int(input("enter hourly wages :")
+name = input("enter employee name:\n")
+wages = int(input("enter hourly wages:")
 hours = int(input("enter regular working hours:")
 total = wages * hours
 print("Regular working wages amount :",total)
